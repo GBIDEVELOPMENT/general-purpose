@@ -10,6 +10,8 @@
 
 **Evidence and counterexamples:** [historical validation-cost audit](validation-case-audit.md), including UR-Recomp non-exercising Windows runs, Expository post-copy Compose teardown, Chunks stalled reboot, precompleted magnets, conflated Compose waits, and visual atlases. The audit distinguishes actual inspected logs from PR-reported claims and unmerged proposals.
 
+For designing and maintaining the verification infrastructure itself (rather than selecting/batching checks), use [Verification Systems Engineering](../../verification-systems-engineering/SKILL.md). Its measurement and lifecycle procedures share this economic model; preserve existing product proof and avoid a new mandatory audit for each change.
+
 ## Decision procedure
 
 1. **Inventory candidates and existing evidence.** Gather A–F or however many actual changes exist, including negative-path requirements. Describe each as entrypoint → state/side effect → observable result. Identify already-passing baselines, affected code and regression oracles. Avoid writing fictional changes to fill a batch.

@@ -34,5 +34,7 @@ jobs:
           test -f /tmp/unrelated-project/skills/evidence-acquisition/SKILL.md
           test -f /tmp/unrelated-project/skills/engineering-resource-discovery/SKILL.md
           test -f /tmp/unrelated-project/skills/product-specification-engineering/SKILL.md
+          test -f /tmp/unrelated-project/skills/verification-systems-engineering/SKILL.md
+          test -f /tmp/unrelated-project/skills/verification-systems-engineering/references/fixture-lifecycle-engineering.md
           python3 /tmp/unrelated-project/skills/scripts/audit_instruction_completeness.py --skills-dir /tmp/unrelated-project/skills --check-contracts
           test -f /tmp/unrelated-project/skills/android-app-development/references/platform-playbooks.md

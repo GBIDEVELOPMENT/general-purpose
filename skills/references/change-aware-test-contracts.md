@@ -8,6 +8,8 @@
 
 **Output:** a bounded, bidirectional relationship trace, explicit treatment of each affected obligation and its tests/evidence/gates, the smallest adequate checks at the appropriate runtime boundary, and a truthful receipt in the existing PR/issue/queue. A new permanent manifest or graph is optional only when repeated omissions justify its upkeep.
 
+When a material change also modifies fixture ownership, workflow/build identity, diagnostics or recurring verification cost, apply the bounded [verification impact procedure](../verification-systems-engineering/references/change-impact-procedures.md). This reference remains the owner of requirement-to-evidence reconciliation; no new audit for unchanged infrastructure.
+
 ## Pre-execution contract gate (before setup, not just before interpreting red)
 
 **For changes to an accepted requirement, UI journey, identity, schema or evidence format, perform a proportional contract review before spending a Gradle/device/provider run.** Write down the current obligation and classify directly affected assertions, fixtures, screenshot producers, artifact inventories, collectors, test selectors and workflow triggers as KEEP / REWRITE / REPLACE-EVIDENCE / RETIRE / BLOCK. Inspect both new and removed names. A test's previous pass, workflow presence or failure is not independent proof of its authority. Treat an unresolved authority dispute as BLOCK for claims relying on it, not permission to delete a check.
