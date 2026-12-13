@@ -1,5 +1,7 @@
 # Verification and efficient CI
 
+For architecture, fixture lifecycle, CI reliability objectives, build reuse, first-failure diagnostics and continuous maintenance of the verification subsystem itself, use [Verification Systems Engineering](../../verification-systems-engineering/SKILL.md) proportionately. Android-specific evidence tiers and gates below remain authoritative within their applicable scope.
+
 ## Evidence ladder
 
 - **E0:** source review, design proposal, screenshots or pure deterministic model tests; no running Android proof.

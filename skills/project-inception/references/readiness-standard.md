@@ -11,6 +11,7 @@ Readiness means that a specific next slice is clear enough to implement without 
 | Model completeness | Competency questions, reverse journeys and classified blank relationships | Repair evidence, aliases and schema before claiming novelty |
 | Product contract | Visible states, controls, default/optional behavior, permissions and privacy | Specify affected user outcomes |
 | Technical contract | Data identities, architecture, boundaries, alternatives, failure ownership | Test consequential premise, isolate uncertain slice |
+| Verification architecture | Proportionate versioned build/test path, evidence reach, resource/producer ownership, reproducible inputs, first failure and meaningful executed counts; reliability and cost baseline or provisional contract | Apply [Verification Systems Engineering V1–V2](../../verification-systems-engineering/SKILL.md) to the affected slice; establish minimal positive/negative infrastructure proof before dependent claims |
 | Verification economy | Observable acceptance for real user journey, focused checks and shared test setup | Select meaningful evidence before large test cycles |
 | Human decisions | Confirmed vs optional vs deferred, trade-offs and recommendation | Request only authority or preference that matters |
 

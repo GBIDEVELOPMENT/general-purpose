@@ -341,3 +341,10 @@ Until then, treat every run count, experiment, stage and infrastructure descript
 ---
 
 **Summary:** The evaluation should be capable of finding that the existing skills help, hurt, are redundant with a shorter checklist, or help only on particular consequential tasks. The target competency is *choosing proportionate, evidence-based actions and knowing when not to act*. The target proof is real decision and delivery quality per total resource cost, not procedural compliance or the appearance of rigor.
+
+
+## Dormant extension: preventive verification architecture
+
+The new [Verification Systems Engineering](verification-systems-engineering/SKILL.md) capability provides a proposed treatment for the prevention dimension of historical CI incidents. No trial execution, extra agents, hosted runs or budget is authorized by this extension. Freeze exact supplied skill bytes and pre-incident evidence; hide later fixes and preserve independent evaluators. Compare baseline, brief checklist and selectively routed full skill (with relevant existing skills held constant). Reuse the three-tier plan; no required new full factorial campaign.
+
+Use held-out incident signatures rather than disclose historical fixes: partial acquisition fails, leaked shared fixture, readiness vs final assertion, missing required case, stale artifact, duplicate build, genuine flaky product race, opaque first failure, valid no-change and unprofitable partition. Require an agent to identify earliest prevention opportunity, implement or specify a bounded owner/identity/diagnostic contract, give discriminating positive/negative controls, preserve product proof and stop proportionately. Judge independent observable behavior on disposable fixtures, not agreement with historical patch or number of added controls. Score defect detection, false green/red, resource cost, diagnostic sufficiency, time/attention and unnecessary infrastructure; record cases where simpler baseline wins. Evaluate after explicit owner resource authorization only. See [casebook](verification-systems-engineering/references/historical-casebook.md) for candidate source families, not answer keys.

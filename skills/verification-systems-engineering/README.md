@@ -1,0 +1,3 @@
+# Verification Systems Engineering 0.1.0
+
+Install by copying the entire [portable skills library](../PORTABILITY.md). Start at [SKILL.md](SKILL.md); load only the relevant procedure. This capability concerns the infrastructure that produces valid engineering evidence, not a second source of product authority. The product specification, evidence/oracle construction, test-contract reconciliation, validation economics and repository hygiene remain their respective owners. Source research and historical cases are retained separately from current instructions. Structural package checks do not establish that agents actually make better engineering decisions; see the [dormant evaluation plan](../AGENT-DECISION-SKILLS-EVALUATION-PLAN.md).
