@@ -8,6 +8,7 @@ No recursive lookup and no website interaction. Intended for manual Actions.
 import argparse, ftplib, hashlib, json, os, subprocess, sys, tempfile
 from pathlib import Path
 from ftp_research_intake import connect
+from ftp_plex_paths import locate_verified
 from run_s01e01_vocal_pilot import main as run_local_pilot
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -38,7 +39,7 @@ def retrieve(ftp, item, output):
             if actual>LIMIT or actual>expected:raise ValueError("FTP bytes exceed declared size")
             sha.update(chunk)
             f.write(chunk)
-        ftp.retrbinary("RETR "+item["remote_path"],write,blocksize=131072)
+        ftp.retrbinary("RETR "+locate_verified(ftp, item),write,blocksize=131072)
     if actual!=expected:raise ValueError("FTP transfer truncated or changed")
     return sha.hexdigest()
 
