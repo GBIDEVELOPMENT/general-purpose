@@ -2,6 +2,10 @@
 
 Direct Android keyboard and touchpad remote for a Windows PC, with no account, cloud or intermediary.
 
+## Planned TV remote support
+
+[USB infrared hardware and RCA arrival checklist](docs/tv-infrared-handoff.md)
+
 ## Version 0.3
 
 - Dark charcoal, keyboard-first screen: compact status, **seven slightly angled red, orange, yellow, green, blue, indigo, violet touchpad stripes**, type/dictate field and three control rows. Android's installed IME opens automatically after connecting, and the layout resizes to keep all controls visible above it.
